@@ -1,8 +1,8 @@
 ﻿{
-    "durable":  false,
+    "durable":  true,
     "schema":  1,
-    "api_base":  "https://raleigh-seen-tabs-artist.trycloudflare.com",
-    "updated_at_utc":  "2026-12-02T06:12:04Z",
-    "mode":  "cloudflare_quick_tunnel",
-    "note_ja":  "Quick tunnel. Replace with Always Free VM + Caddy for durable sales HTTPS."
+    "api_base":  "https://wlm-license-api.bendayo24.workers.dev",
+    "updated_at_utc":  "2026-12-03T01:56:14Z",
+    "mode":  "cloudflare_worker_d1_free",
+    "note_ja":  "Durable Cloudflare Worker+D1 free tier license API"
 }
