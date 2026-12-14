@@ -1,0 +1,11 @@
+{
+  "format": "wlm-static-license-blob/v1",
+  "kdf": "pbkdf2-hmac-sha256",
+  "iterations": 210000,
+  "salt_b64": "SSBmoOQJioithjFYG-IpwQ",
+  "nonce_b64": "O90N-4GPl73M5Z25",
+  "ciphertext_b64": "T3gV_gOBGzJ_Ie-gotn-NvfxBnmPIZ23bMwBe-IbhQKqm8de1O82Da3Ae9qVYm3zfRFBQJpfgMOV3XozOD9e0i7QyKC7OAEqAQj3ytpROd29V7x7l37Ae7u0Bk8jGshYCFECeMZWwFp-9435ZhG6xpgDmdS-ndMOnqk1VecTxT7XXl5Y6pAaIXqMp9ldFszD5T6QVdxlUIE9C6xd7W1JOkE7OIn4RPasdZq22tJvji_PMJ3S9Tl1Va1qcdiDTPryEVHGREJcXuPIX0M42INu3GdcwjoCEu4ZxdLeAO1soSkVKQwphUutLCyywvWZXkoZD58K-osJyN1RgVmlYEjJALckhVIAwzKrl2o6DqTfk3m73RbVhXBgidzxwVIcSI2_NILY3VFsDMY25KdmseQTE3lSE6lIRzjY6mFQGCBkrTH81Cm8_oYnCuJbMSatINX1yRielctqRzrCKcCU",
+  "product_code": "wlm.mail.v3",
+  "edition": "V3",
+  "alg": "aes-256-gcm"
+}
